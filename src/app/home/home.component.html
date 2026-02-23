@@ -1,31 +1,72 @@
-<div class="container">
-    <div class="row">
-        <!-- About me-->
-        <div class="col-lg shadow border m-1">
-            <div class="text-center">
-                <h2>About me</h2>
-                <br>
-                <img src="../../assets/img.jpeg" alt="profile picture" width="256" height="256" class="rounded-circle">
-                <br>
-                <br>
-                <p>I am a professional in the area of Technology, University graduate in Web Design and Development, I have acquired theoretical and practical knowledge and skills to increase productivity in the field of computing; In addition, a high comprehensive training with extensive and solid knowledge in different areas such as: web programming, web design, development of web and mobile applications, software engineering, technical support, database management, networks, language management, administration of projects, among others. I consider myself a very self-taught person who likes to learn and acquire new knowledge, I like to solve problems, proactive, I like to be multifunctional and apply all my knowledge to do more efficient and effective work.</p>
-            </div>
-        </div>
+<div class="portfolio-page">
+  <header class="hero" id="about">
+    <nav class="top-nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
-        <!--Featured Project-->
-        <div class="col-lg shadow border m-1">
-            <div class="text-center">
-                <h2>Featured Project</h2>
-                <h4>{{featuredProject.name}}</h4>
-            </div>
-
-            <carousel>
-                <div *ngFor="let picture of featuredProject.pictures">
-                    <slide><img src={{picture}} alt="slide" style="display: block; width: 100%;"></slide>
-                </div>
-            </carousel>
-
-            <p class="mt-2">{{featuredProject.summary}}</p>
-        </div>
+    <div class="hero-content">
+      <p class="eyebrow">QA Analyst & IT Consultant</p>
+      <h1>Building reliable digital experiences through quality, strategy, and precision.</h1>
+      <p class="intro">
+        I help teams ship confidently by combining quality assurance expertise, test planning,
+        and IT consulting with a focus on measurable business outcomes.
+      </p>
+      <a class="cta" href="#contact">Let's Collaborate</a>
     </div>
+  </header>
+
+  <main>
+    <section class="panel" id="skills">
+      <h2>Skills</h2>
+      <div class="grid cards">
+        <article>
+          <h3>Quality Assurance</h3>
+          <p>Test planning, exploratory testing, regression cycles, risk analysis, and UAT support.</p>
+        </article>
+        <article>
+          <h3>Automation & Tools</h3>
+          <p>Selenium, Cypress, Postman, API validation, bug tracking workflows, and CI integrations.</p>
+        </article>
+        <article>
+          <h3>IT Consulting</h3>
+          <p>Process optimization, requirements analysis, stakeholder communication, and roadmap guidance.</p>
+        </article>
+        <article>
+          <h3>Reporting & Metrics</h3>
+          <p>QA dashboards, defect trend analysis, release readiness reporting, and KPI monitoring.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="projects">
+      <h2>Projects</h2>
+      <div class="grid projects">
+        <article>
+          <span>Enterprise QA Framework</span>
+          <p>Designed a reusable test framework that reduced manual regression effort by 45% across multiple products.</p>
+        </article>
+        <article>
+          <span>IT Service Audit</span>
+          <p>Performed infrastructure and workflow assessment, delivering actionable improvements for incident response time.</p>
+        </article>
+        <article>
+          <span>eCommerce Quality Transformation</span>
+          <p>Led end-to-end QA process redesign and introduced release gates that improved production stability.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="contact">
+      <h2>Contact</h2>
+      <p class="contact-copy">Open to remote and on-site consulting opportunities. Let's discuss your project goals.</p>
+      <div class="contact-list">
+        <a href="mailto:qa.consultant@example.com">qa.consultant@example.com</a>
+        <a href="tel:+10000000000">+1 (000) 000-0000</a>
+        <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn Profile</a>
+      </div>
+    </section>
+  </main>
 </div>

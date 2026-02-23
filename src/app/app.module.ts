@@ -14,6 +14,7 @@ import { ProjectCardComponent } from './project-card/project-card.component';
 import { ModalModule } from 'ngx-bootstrap/modal';
 import { ProjectModalComponent } from './project-modal/project-modal.component';
 import { CarouselModule } from 'ngx-bootstrap/carousel';
+import { IntroComponent } from './intro/intro.component';
 
 @NgModule({
   declarations: [
@@ -25,7 +26,8 @@ import { CarouselModule } from 'ngx-bootstrap/carousel';
     ResumeComponent,
     ContactComponent,
     ProjectCardComponent,
-    ProjectModalComponent
+    ProjectModalComponent,
+    IntroComponent
   ],
   imports: [
     BrowserModule,
